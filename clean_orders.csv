@@ -1,0 +1,5 @@
+order_id,order_date,customer_id,city,product,quantity,unit_price,status
+1001,2026-12-20,C001,Mumbai,Wireless Mouse,2,799,delivered
+1002,2026-12-20,C002,Delhi,Running Shoes,1,3299,delivered
+1005,2026-12-20,C004,Mumbai,USB-C Cable,4,299,cancelled
+1006,2026-12-20,C001,Bengaluru,Bluetooth Speaker,1,2499,delivered
